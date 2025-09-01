@@ -1,0 +1,205 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Menbere", sans-serif;
+}
+header .header-container{
+    width: 80%;
+    margin: 20px auto;
+}
+header .header-container #header-btn{
+    color: gray;
+    background-color: transparent;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+header .header-container #header-btn:hover{
+    background-color: rgb(171, 171, 171);
+    color: black;
+}
+main .hero-section .hero-content {
+    width: 80%;
+    margin: 0px auto;
+}
+main .hero-section .hero-content .col-lg-6 {
+    align-content: center;
+}
+main .hero-section .hero-content .left-content {
+    width: 90%;
+}
+main .hero-section .hero-content .left-content h1{
+    text-transform: uppercase;
+    font-weight: 800;
+}
+main .hero-section .hero-content .left-content #btn1{
+    color: white;
+    background-color: rgb(241, 103, 23);
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+main .hero-section .hero-content .left-content #btn1:hover{
+    color: rgb(241, 103, 23);
+    background-color: transparent;
+    border: 2px solid rgb(241, 103, 23);
+    transition-duration: 0.3s;
+}
+main .hero-section .hero-content .left-content #btn2{
+    color: gray;
+    background-color: transparent;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+main .hero-section .hero-content .left-content #btn2:hover{
+    background-color: rgb(171, 171, 171);
+    color: black;
+}
+main .hero-section .hero-content .col-lg-6 .right-image img{
+    width: 100%;
+    border-radius: 20px;
+}
+main .type-section .section-content{
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 50px;
+}
+main .type-section .section-content .section-images {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+main .type-section .section-content .section-images .image-1 {
+    width: 30%;
+    padding:10px;
+}
+main .type-section .section-content .section-images .image-1 img {
+    width: 100%;
+    border-radius: 10px;
+    height: 100%;
+}
+main .type-section .section-content .section-images .image-2 {
+    width: 70%;
+    padding:10px;
+    height: 100%;
+}
+main .type-section .section-content .section-images .image-2 img {
+    width: 100%;
+    height: 20%;
+    border-radius: 10px;
+}
+main .type-section .section-content .col-lg-4 {
+    align-content: center;
+}
+main .type-section .section-content .col-lg-4 .mech-keyboard{
+    width: 80%;
+    margin: auto 0px auto auto;
+}
+main .type-section .section-content .col-lg-4 .mech-keyboard h2 {
+    text-transform: uppercase;
+    font-weight: 800;
+}
+main .custom-section .custom-content {
+    display: flex;
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 80px;
+}
+main .custom-section .custom-content .col-lg-8 {
+    margin: auto 0px;
+}
+main .custom-section .custom-content .image-side img{
+    width: 100%;
+    border-radius: 10px;
+}
+main .feature-section {
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 80px;
+}
+main .feature-section .features .feature-image {
+    width: fit-content;
+    padding: 10px;
+    background-color: orange;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+main .feature-section .features .feature-image img {
+    width: 100%;
+    padding: 10px;
+    background-color: orange;
+}
+main .feature-section .features .feature-text h4 {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 17px;
+}
+footer .footer-container{
+    text-align: center;
+    margin-top: 80px;
+}
+
+
+
+/* RESPONSIVENESS */
+@media(min-width:992px){
+
+}
+@media(max-width:992px){
+    header .header-container{
+        width: 95%;
+        margin: 10px auto;
+    }
+    main .hero-section .hero-content {
+        width: 95%;
+    }
+    main .hero-section .hero-content .left-content .buttons {
+        display: flex;
+        justify-content: space-between;
+    }
+    main .hero-section .hero-content .left-content #btn1{
+        font-size: 12px;
+    }
+    main .hero-section .hero-content .left-content #btn2{
+        font-size: 12px;
+    }
+    main .hero-section .hero-content .col-lg-6 .right-image {
+        margin-top: 20px;
+    }
+    main .type-section .section-content{
+        width: 95%;
+        margin-top: 20px;
+    }
+    main .type-section .section-content .section-images {
+        width: 100%;
+    }
+    main .type-section .section-content .col-lg-8 {
+        padding: 0px;
+    }
+    main .type-section .section-content .col-lg-4 .mech-keyboard{
+        width: 100%;
+        text-align: center;
+    }
+    main .custom-section .custom-content {
+        width: 95%;
+        margin-top: 20px;
+    }
+    main .feature-section {
+        width: 95%;
+        margin-top: 40px;
+        text-align: center;
+    }
+    main .feature-section .features .feature-image {
+        margin: 0px auto;
+    }
+    footer .footer-container{
+        margin-top: 50px;
+    }
+}
